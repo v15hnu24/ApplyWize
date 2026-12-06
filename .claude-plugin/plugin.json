@@ -1,0 +1,23 @@
+{
+  "name": "applywize",
+  "version": "0.1.0",
+  "description": "Find fresh jobs, tailor your resume to each one, and get applications ready to submit with your ApplyWize account.",
+  "author": {
+    "name": "ApplyWize",
+    "url": "https://applywize.co"
+  },
+  "homepage": "https://applywize.co",
+  "repository": "https://github.com/v15hnu24/ApplyWize",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "job-search",
+    "resume",
+    "resume-tailoring",
+    "applications",
+    "mcp"
+  ],
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://applywize.co/privacy",
+  "termsOfServiceUrl": "https://applywize.co/terms"
+}

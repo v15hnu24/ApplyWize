@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, credits or billing
+    url: https://applywize.co/dashboard/help
+    about: Questions about your ApplyWize account go to support, not here.
+  - name: Security problem
+    url: https://github.com/v15hnu24/ApplyWize/security/advisories/new
+    about: Report privately, please.

@@ -1,0 +1,17 @@
+{
+  "name": "applywize",
+  "owner": { "name": "ApplyWize", "url": "https://applywize.co" },
+  "metadata": {
+    "description": "The official ApplyWize plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "applywize",
+      "source": "./",
+      "description": "Find fresh jobs, tailor your resume to each one, and get applications ready to submit with your ApplyWize account.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://applywize.co"
+    }
+  ]
+}

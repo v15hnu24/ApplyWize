@@ -1,0 +1,18 @@
+name: Something does not work
+description: The skill did the wrong thing or a setup step is out of date
+labels: [bug]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app
+      options: [Claude Code, Claude web or desktop, ChatGPT, Cursor, VS Code, Codex, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked, what the assistant did, and what you expected. Remove any personal details.
+    validations:
+      required: true

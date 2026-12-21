@@ -20,10 +20,9 @@
 
 ---
 
-> **Status, December 2026:** the connector at `mcp.applywize.co` is opening
-> soon. Until it is live, the skill takes you through the same steps on
-> [applywize.co](https://applywize.co). Watch this repository to hear when
-> it opens.
+> **The connector is live.** Add `https://mcp.applywize.co/mcp` to your AI app
+> and sign in with Google. The steps for each app are [below](#install) and at
+> [applywize.co/connect](https://applywize.co/connect).
 
 ## What it does
 
